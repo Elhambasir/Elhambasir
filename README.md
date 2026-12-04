@@ -5,7 +5,7 @@ mostly with **Next.js, TypeScript and React**, plus **Electron** and **Flutter**
 
 - 🔭 Lately: a ride-booking website and admin panel, a pharmacy management system
   (web, desktop and wholesale apps), and a Flutter accounting app
-- 💼 Open to freelance and full-time work
+- 💼 Open to freelance and side projects.
 - 🌐 Portfolio: [elham.cheshma.app](https://elham.cheshma.app) · [LinkedIn](https://www.linkedin.com/in/basirelhamahmadi) · 📫 elham1378basir@gmail.com
 
 #### Stack
